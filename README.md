@@ -29,11 +29,7 @@ The notebook uses Python and the following libraries:
 - scikit-learn – TF-IDF vectorisation, data splitting, class weighting and model evaluation.
 - tensorflow / keras – neural network construction and training.
 NLTK data resources used include punkt, stopwords, wordnet and the relevant tokenizer resources downloaded in the notebook.
-Project Structure
-.
-├── C09_M08(1).ipynb
-├── amazon_reviews_lab.csv
-└── README.md
+
 Analysis and Methodology
 Part 1: Natural Language Processing (NLP)
 The review text is prepared for analysis by:
